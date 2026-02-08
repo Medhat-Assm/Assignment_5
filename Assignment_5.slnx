@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="array_statistics/array_statistics.csproj" />
+  <Project Path="basic_calculator_functions/basic_calculator_functions.csproj" />
+  <Project Path="circle_calculator_with_out/circle_calculator_with_out.csproj" />
+  <Project Path="mini_student_grade_manager/mini_student_grade_manager.csproj" />
+  <Project Path="q1_day_of_the_week/q1_day_of_the_week.csproj" />
+  <Project Path="student_grades_matrix/student_grades_matrix.csproj" />
+</Solution>
